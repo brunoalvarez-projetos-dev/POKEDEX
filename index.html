@@ -3,17 +3,16 @@
 
 <head>
     <meta charset="UTF-8">
-    <meta name="viewport" content="width=, initial-scale=1.0">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <link rel="stylesheet" href="style.css">
     <title>Pokedex</title>
 </head>
 
 <body>
-    <video autoplay muted loop id="video-fundo">
+    <video autoplay muted loop playsinline id="video-fundo">
         <source src="fundo.mp4" type="video/mp4">
     </video>
 
-    <div class="container">
     <div class="container">
         <div class="topo">
             <h1>Pokedex</h1>
@@ -21,19 +20,21 @@
         </div>
 
         <div class="pesquisa">
-            <input type="text" name="" id="pokemon" placeholder="Digite o nome ou ID">
+            <input type="text" id="pokemon" placeholder="Digite o nome ou ID">
             <button id="btn-pesquisa">Buscar</button>
         </div>
         <p id="mensagem"></p>
         <div class="card" id="card-pokemon">
-            <img src="https://cdn-icons-png.flaticon.com/512/1033/1033032.png" alt="" id="pokemon-sprite">
+            <img src="https://cdn-icons-png.flaticon.com/512/1033/1033032.png" alt="Sprite do Pokémon" id="pokemon-sprite">
             <h2 id="pokemon-nome"></h2>
             <p>
                 <strong>ID:</strong> <span id="pokemon-id"></span>
-            <strong>Tipo:</strong> <span id="pokemon-tipo"></span></p>
+                <strong>Tipo:</strong> <span id="pokemon-tipo"></span>
+            </p>
             <p>
                 <strong>Altura:</strong> <span id="pokemon-altura"></span>
-            <strong>Peso:</strong> <span id="pokemon-peso"></span></p>
+                <strong>Peso:</strong> <span id="pokemon-peso"></span>
+            </p>
         </div>
     </div>
 
